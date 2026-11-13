@@ -75,7 +75,7 @@ function scrollToSection(id) {
 
 <header class="case-hero">
     <div class="case-hero-bg">
-        <img src="assets/images/CoverCristaline.png" alt="Cristaline Rebrand" />
+        <img src="assets/images/CoverCristaline.webp" alt="Cristaline Rebrand" />
     </div>
     <div class="case-hero-overlay"></div>
     <div class="case-hero-content">

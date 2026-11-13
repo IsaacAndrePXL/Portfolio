@@ -6,7 +6,7 @@
     "price": 9.5,
     "veggie": true,
     "ingredients": ["Tomato", "Mozzarella", "Basil"],
-    "image": "Pictures/Margherita.png",
+    "image": "Pictures/Margherita.webp",
     "options": [
       { "key": "extra_mozzarella", "label": "Extra mozzarella", "type": "extra", "price": 2.0 },
       { "key": "extra_garlic_oil", "label": "Extra garlic oil", "type": "extra", "price": 1.5 },
@@ -25,7 +25,7 @@
     "price": 11.0,
     "veggie": false,
     "ingredients": ["Tomato", "Mozzarella", "Pepperoni"],
-    "image": "Pictures/Pepperoni.png",
+    "image": "Pictures/Pepperoni.webp",
     "options": [
       { "key": "extra_pepperoni", "label": "Extra pepperoni", "type": "extra", "price": 2.0 },
       { "key": "extra_cheese", "label": "Extra cheese", "type": "extra", "price": 2.0 },
@@ -45,7 +45,7 @@
     "price": 10.5,
     "veggie": true,
     "ingredients": ["Tomato", "Mozzarella", "Mushrooms"],
-    "image": "Pictures/Al_funghi.png",
+    "image": "Pictures/Al_funghi.webp",
     "options": [
       { "key": "extra_mushrooms", "label": "Extra mushrooms", "type": "extra", "price": 1.5 },
       { "key": "truffle_oil", "label": "Truffle oil", "type": "extra", "price": 2.5 },
@@ -64,7 +64,7 @@
     "price": 12.0,
     "veggie": false,
     "ingredients": ["Spaghetti", "Beef mince", "Tomato sauce", "Parmesan", "Onion"],
-    "image": "Pictures/Bolognese.png",
+    "image": "Pictures/Bolognese.webp",
     "options": [
       { "key": "extra_beef", "label": "Extra beef", "type": "extra", "price": 2.0 },
       { "key": "extra_parmesan", "label": "Extra parmesan", "type": "extra", "price": 1.5 },
@@ -83,7 +83,7 @@
     "price": 13.0,
     "veggie": false,
     "ingredients": ["Tagliatelle", "Pancetta", "Egg", "Parmesan", "Black pepper"],
-    "image": "Pictures/Carbonara.png",
+    "image": "Pictures/Carbonara.webp",
     "options": [
       { "key": "extra_pancetta", "label": "Extra pancetta", "type": "extra", "price": 2.0 },
       { "key": "extra_parmesan", "label": "Extra parmesan", "type": "extra", "price": 1.5 },
@@ -102,7 +102,7 @@
     "price": 11.0,
     "veggie": true,
     "ingredients": ["Penne", "Tomato sauce", "Garlic", "Chili", "Parsley"],
-    "image": "Pictures/Arrabbiata.png",
+    "image": "Pictures/Arrabbiata.webp",
     "options": [
       { "key": "extra_chili", "label": "Extra chili", "type": "extra", "price": 0.5 },
       { "key": "extra_garlic", "label": "Extra garlic", "type": "extra", "price": 0.5 },
@@ -121,7 +121,7 @@
     "price": 8.5,
     "veggie": false,
     "ingredients": ["Romaine", "Croutons", "Parmesan", "Caesar dressing", "Chicken"],
-    "image": "Pictures/Caesar_salad.png",
+    "image": "Pictures/Caesar_salad.webp",
     "options": [
       { "key": "extra_chicken", "label": "Extra chicken", "type": "extra", "price": 2.0 },
       { "key": "extra_parmesan", "label": "Extra parmesan", "type": "extra", "price": 1.5 },
@@ -140,7 +140,7 @@
     "price": 8.0,
     "veggie": true,
     "ingredients": ["Tomato", "Cucumber", "Red onion", "Feta", "Olives", "Oregano"],
-    "image": "Pictures/Greek_salad.png",
+    "image": "Pictures/Greek_salad.webp",
     "options": [
       { "key": "extra_feta", "label": "Extra feta", "type": "extra", "price": 1.5 },
       { "key": "extra_olives", "label": "Extra olives", "type": "extra", "price": 1.0 },
@@ -159,7 +159,7 @@
     "price": 5.5,
     "veggie": true,
     "ingredients": ["Ladyfingers", "Mascarpone", "Coffee", "Cocoa"],
-    "image": "Pictures/Tiramisu.png",
+    "image": "Pictures/Tiramisu.webp",
     "options": [
       { "key": "extra_cocoa", "label": "Extra cocoa", "type": "extra", "price": 0.3 },
       { "key": "extra_mascarpone", "label": "Extra mascarpone", "type": "extra", "price": 1.0 },
@@ -177,7 +177,7 @@
     "price": 5.5,
     "veggie": true,
     "ingredients": ["Cream cheese", "Sugar", "Eggs", "Biscuit base"],
-    "image": "Pictures/Cheesecake.png",
+    "image": "Pictures/Cheesecake.webp",
     "options": [
       { "key": "strawberry_coulis", "label": "Strawberry coulis", "type": "extra", "price": 1.0 },
       { "key": "extra_cream", "label": "Extra whipped cream", "type": "extra", "price": 0.5 },
@@ -195,7 +195,7 @@
     "price": 3.5,
     "veggie": true,
     "ingredients": ["Lemon", "Water", "Sugar", "Ice"],
-    "image": "Pictures/Lemonade.png",
+    "image": "Pictures/Lemonade.webp",
     "options": [
       { "key": "mint_leaves", "label": "Mint leaves", "type": "extra", "price": 0.5 },
       { "key": "large_size", "label": "Large size", "type": "extra", "price": 1.0 },
@@ -213,7 +213,7 @@
     "price": 2.5,
     "veggie": true,
     "ingredients": ["Coffee beans", "Water"],
-    "image": "Pictures/Espresso.png",
+    "image": "Pictures/Espresso.webp",
     "options": [
       { "key": "double_shot", "label": "Double shot", "type": "extra", "price": 1.0 },
       { "key": "lemon_zest", "label": "Lemon zest", "type": "extra", "price": 0.3 },

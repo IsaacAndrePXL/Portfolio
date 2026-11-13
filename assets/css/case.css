@@ -562,3 +562,71 @@
         grid-template-columns: 1fr;
     }
 }
+
+/* ── DOCUMENTENLIJST ─────────────────────────────────────────── */
+.doc-list {
+    list-style: none;
+    max-width: 680px;
+    margin: 2rem auto 0;
+    padding: 0;
+    text-align: left;
+    border-top: 1px solid var(--border-dim);
+}
+
+.doc-list li + li {
+    border-top: 1px solid var(--border-dim);
+}
+
+.doc-list a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.15rem .25rem;
+    color: var(--white);
+    text-decoration: none;
+    transition: color .2s;
+}
+
+.doc-list a:hover {
+    color: var(--accent-hi);
+}
+
+.doc-icon,
+.doc-arrow {
+    flex: 0 0 auto;
+    display: inline-flex;
+    color: var(--silver);
+    transition: color .2s, transform .25s var(--ease-snap);
+}
+
+.doc-list a:hover .doc-icon,
+.doc-list a:hover .doc-arrow {
+    color: var(--accent-hi);
+}
+
+.doc-list a:hover .doc-arrow {
+    transform: translateX(4px);
+}
+
+.doc-text {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+}
+
+.doc-title {
+    font-family: var(--ff-sub);
+    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.doc-meta {
+    font-size: .82rem;
+    color: var(--silver);
+}
+
+.doc-arrow {
+    margin-left: auto;
+}
