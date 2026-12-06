@@ -630,3 +630,128 @@
 .doc-arrow {
     margin-left: auto;
 }
+
+/* ── DATACASE: TABEL, TOPICS EN SCORES ───────────────────────── */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.8rem 0 .5rem;
+    font-size: .86rem;
+}
+
+.data-table th {
+    font-family: var(--ff-sub);
+    font-size: .66rem;
+    font-weight: 700;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-align: left;
+    padding: .5rem 1rem .7rem 0;
+    border-bottom: 1px solid var(--baltic);
+}
+
+.data-table td {
+    padding: .7rem 1rem .7rem 0;
+    border-bottom: 1px solid var(--border-dim);
+    color: var(--silver);
+    line-height: 1.6;
+    vertical-align: top;
+}
+
+.data-table td:first-child {
+    color: var(--white);
+    font-family: var(--ff-body);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.case-note {
+    margin-top: 1.6rem !important;
+    padding-left: 1.2rem;
+    border-left: 2px solid var(--baltic);
+    font-size: .92rem !important;
+}
+
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 1px;
+    background: var(--border-dim);
+    border: 1px solid var(--border-dim);
+    margin: 2rem 0 .5rem;
+}
+
+.topic-card {
+    background: var(--prussian);
+    padding: 1.6rem 1.5rem 1.8rem;
+    transition: background .3s;
+}
+
+.topic-card:hover { background: rgba(72,100,147,.08); }
+
+.topic-num {
+    font-family: var(--ff-sub);
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--wisteria) !important;
+}
+
+.case-section-body .topic-figure {
+    font-family: var(--ff-display);
+    font-size: clamp(1.9rem, 3.2vw, 2.7rem);
+    line-height: 1;
+    color: var(--white);
+    margin: .55rem 0 .6rem;
+    max-width: none;
+}
+
+.case-section-body .topic-card p {
+    font-size: .84rem;
+    line-height: 1.65;
+    max-width: none;
+}
+
+.score-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    background: var(--border-dim);
+    border: 1px solid var(--border-dim);
+    margin-top: 2rem;
+}
+
+.score {
+    background: var(--prussian);
+    padding: 1.4rem 1.5rem;
+}
+
+.score-value {
+    font-family: var(--ff-display);
+    font-size: 2.4rem;
+    line-height: 1;
+    color: var(--white);
+}
+
+.score-label {
+    font-family: var(--ff-sub);
+    font-size: .65rem;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: .5rem;
+}
+
+.case-quote {
+    margin-top: 2rem;
+    padding-left: 1.5rem;
+    border-left: 2px solid var(--wisteria);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    font-style: italic;
+    color: var(--white);
+    max-width: 640px;
+}

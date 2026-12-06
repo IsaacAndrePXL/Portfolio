@@ -62,7 +62,8 @@ document.addEventListener('DOMContentLoaded', () => {
         { url: 'fontfolio.html',         title: 'Fontfolio ITC Benguiat' },
         { url: 'cristaline.html',        title: 'Cristaline Rebrand' },
         { url: 'takeaway.html',          title: 'Takeaway (DishDash)' },
-        { url: 'bakkerij.html',          title: 'Bakkerij Website' }
+        { url: 'bakkerij.html',          title: 'Bakkerij Website' },
+        { url: 'pintjes.html',           title: 'Elke dag vier pintjes?' }
     ];
 
     const caseNav = document.getElementById('dynamic-case-nav');

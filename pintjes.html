@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elke dag vier pintjes? — Isaac André</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/icons/Icon.svg">
+    <link rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/case.css" />
+</head>
+<body>
+<div id="cursor"></div>
+
+<header class="case-hero">
+    <span aria-hidden="true" style="position: absolute; right: 3rem; bottom: 2rem; z-index: 1; font-family: var(--ff-display); font-size: clamp(7rem, 24vw, 22rem); line-height: .8; color: rgba(72,100,147,.16); pointer-events: none;">29,1%</span>
+    <div class="case-hero-overlay"></div>
+    <div class="case-hero-content">
+        <a href="projects.html" class="case-back">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M13 8H3M7 12l-4-4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Terug naar projecten
+        </a>
+        <h1 class="case-title">ELKE DAG<br>VIER PINTJES?</h1>
+        <p class="case-subtitle">
+            Een dataposter over wat Vlaamse studenten echt drinken. Zeven op de tien blijven onder de richtlijn,
+            een kleine groep drinkt bijna tien keer meer — en die uitschieter bepaalt het verhaal.
+        </p>
+    </div>
+</header>
+
+<main class="case-body">
+
+    <div class="case-stats reveal">
+        <div class="case-stat">
+            <p class="stat-label">Project</p>
+            <p class="stat-value">PE2 · Datavisualisatie</p>
+        </div>
+        <div class="case-stat">
+            <p class="stat-label">Vorm</p>
+            <p class="stat-value">A3-poster</p>
+        </div>
+        <div class="case-stat">
+            <p class="stat-label">Data</p>
+            <p class="stat-value">VAD &amp; Sciensano</p>
+        </div>
+        <div class="case-stat">
+            <p class="stat-label">Jaar</p>
+            <p class="stat-value">2026</p>
+        </div>
+    </div>
+
+    <div class="case-section reveal">
+        <p class="case-section-label">01 — Onderzoek</p>
+        <div class="case-section-body">
+            <h3>De noemer is de hoofdpersoon.</h3>
+            <p>
+                De poster begint niet bij een grafiek maar bij een vraag: hoeveel drinken Vlaamse studenten echt,
+                en wie drinkt het meest? De cijfers komen uit het VAD-rapport <em>In hogere sferen? Volume 6</em>
+                (n = 11.198 studenten die tijdens de lesperiode dronken) en uit Sciensano voor de richtlijn en de
+                sterftecijfers. Geen nieuwsartikel, geen persbericht: de originele rapporten.
+            </p>
+            <p>
+                Het kerninzicht: 70,9% drinkt gemiddeld 2,9 glazen per week, 29,1% drinkt 28,0 glazen. Die kleine
+                groep drinkt bijna tien keer meer. Het gemiddelde van 10,2 glazen verbergt dus twee heel
+                verschillende groepen.
+            </p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Gegeven</th>
+                        <th>Waarde</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Noemer</td>
+                        <td>11.198 studenten die tijdens de lesperiode dronken</td>
+                    </tr>
+                    <tr>
+                        <td>Onder de richtlijn</td>
+                        <td>70,9% · gemiddeld 2,9 glazen per week</td>
+                    </tr>
+                    <tr>
+                        <td>Boven de richtlijn</td>
+                        <td>29,1% · gemiddeld 28,0 glazen per week</td>
+                    </tr>
+                    <tr>
+                        <td>Verhouding</td>
+                        <td>28,0 / 2,9 ≈ 9,7 — bijna tien keer meer</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p class="case-note">
+                Een cijfer kan kloppen en toch fout staan. Het persbericht noemde 22% (alle studenten), het rapport
+                29,1% (de drinkers in de lesperiode). De poster gebruikt voor teller en noemer dezelfde groep, en
+                zet de noemer telkens naast het cijfer.
+            </p>
+        </div>
+    </div>
+
+    <div class="case-section reveal">
+        <p class="case-section-label">02 — Vormgeving</p>
+        <div class="case-section-body">
+            <h3>Papier, inkt en één signaalrood.</h3>
+            <p>
+                Geen stockfoto's, geen 3D, geen dubbele as. De data is het beeld: een balk van 100%, twee balken,
+                drie staven en dertien streepjes. De poster blijft leesbaar in grijswaarden, want de verschillen
+                zitten ook in helderheid en positie.
+            </p>
+
+            <h4 class="case-color-heading">Kleurpalet</h4>
+            <div class="case-color-grid">
+                <div>
+                    <div class="color-preview" style="background-color: #F2E0CA;"></div>
+                    <p class="stat-label color-label">Papier</p>
+                </div>
+                <div>
+                    <div class="color-preview" style="background-color: #FBF4E2;"></div>
+                    <p class="stat-label color-label">Room</p>
+                </div>
+                <div>
+                    <div class="color-preview" style="background-color: #972121;"></div>
+                    <p class="stat-label color-label">Signaalrood</p>
+                </div>
+                <div>
+                    <div class="color-preview" style="background-color: #E2A62E;"></div>
+                    <p class="stat-label color-label">Goud</p>
+                </div>
+                <div>
+                    <div class="color-preview" style="background-color: #CFAE81;"></div>
+                    <p class="stat-label color-label">Beige</p>
+                </div>
+                <div>
+                    <div class="color-preview" style="background-color: #3E0B0A;"></div>
+                    <p class="stat-label color-label">Donkerbruin</p>
+                </div>
+            </div>
+
+            <p>
+                Rood is één kleur voor één ding: de uitschieter. Goud is de tweede datakleur, room en beige zijn
+                drager. Geen rood voor de student, alleen voor het inzicht.
+            </p>
+            <p>
+                Vier lettertypen met elk een taak: <strong>Anton</strong> voor de titel op twee meter,
+                <strong>Alfa Slab One</strong> voor de cijfers, <strong>Space Grotesk</strong> voor de uitleg en
+                <strong>Overpass Mono</strong> voor bronnen en legenda's. De kleinste tekst is 8,25 pt.
+            </p>
+        </div>
+    </div>
+
+    <div class="case-section reveal">
+        <p class="case-section-label">03 — Eindontwerp</p>
+        <div class="case-section-body">
+            <h3>Vijf topics, één leesroute.</h3>
+            <p>
+                De lezer start bij de kernzin en gaat dan van verdeling naar patroon, wie, norm en prijs.
+                De CTA sluit af met een handeling in plaats van een verwijt.
+            </p>
+
+            <div class="topic-grid">
+                <div class="topic-card">
+                    <p class="topic-num">01 — De verdeling</p>
+                    <p class="topic-figure">70,9 / 29,1</p>
+                    <p>Zeven op de tien blijven onder de richtlijn; de uitschieter drinkt bijna tien keer meer.</p>
+                </div>
+                <div class="topic-card">
+                    <p class="topic-num">02 — Het patroon</p>
+                    <p class="topic-figure">30,2%</p>
+                    <p>Drinkt minstens maandelijks te veel; 43,8% voelt zich maandelijks dronken. Het risico zit in de avond, niet in de week.</p>
+                </div>
+                <div class="topic-card">
+                    <p class="topic-num">03 — Wie</p>
+                    <p class="topic-figure">15,6 / 5,7</p>
+                    <p>Mannen drinken bijna drie keer zoveel als vrouwen; 42,8% tegen 17,8% zit boven de richtlijn.</p>
+                </div>
+                <div class="topic-card">
+                    <p class="topic-num">04 — De norm</p>
+                    <p class="topic-figure">10 / 19,9 / 28</p>
+                    <p>De richtlijn is 10 glazen, zware drinkers denken dat 19,9 nog ok is — en drinken 28.</p>
+                </div>
+                <div class="topic-card">
+                    <p class="topic-num">05 — De prijs</p>
+                    <p class="topic-figure">4.603</p>
+                    <p>Sterfgevallen per jaar in België, 13 per dag, en 111.872 verloren levensjaren. Alle leeftijden, 2022.</p>
+                </div>
+            </div>
+
+            <p class="case-note">
+                De poster is A3 (297 × 420 mm) met 3 mm afloop, volledig vector en in CMYK. De CTA:
+                38,5% wisselt al af met een alcoholvrij drankje — wissel jij ook?
+            </p>
+        </div>
+    </div>
+
+    <div class="case-section reveal">
+        <p class="case-section-label">04 — Reflectie</p>
+        <div class="case-section-body">
+            <h3>De les zat in de noemer.</h3>
+            <p>
+                De grootste fout was niet visueel maar statistisch: in de titel stond bijna 22%, een percentage over
+                alle studenten, terwijl 29,1% over de drinkers in de lesperiode gaat. Sindsdien controleert elke
+                publicatie vier dingen: wie is de noemer, wanneer is het gemeten, waarmee vergelijk ik, en wat zegt
+                het label erbij.
+            </p>
+
+            <div class="score-list">
+                <div class="score">
+                    <p class="score-value">4/5</p>
+                    <p class="score-label">Data</p>
+                </div>
+                <div class="score">
+                    <p class="score-value">4/5</p>
+                    <p class="score-label">Vormgeving</p>
+                </div>
+                <div class="score">
+                    <p class="score-value">4/5</p>
+                    <p class="score-label">Storytelling</p>
+                </div>
+                <div class="score">
+                    <p class="score-value">4/5</p>
+                    <p class="score-label">Techniek</p>
+                </div>
+            </div>
+
+            <blockquote class="case-quote">
+                Een goede dataposter begint niet bij de grafiek, maar bij de noemer.
+            </blockquote>
+        </div>
+    </div>
+
+</main>
+
+<nav class="case-nav reveal" id="dynamic-case-nav">
+    <div class="case-nav-inner">
+        <a href="#" class="case-nav-link prev" style="visibility: hidden;">
+            <span class="case-nav-dir">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                    <path d="M13 8H3M7 12l-4-4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Vorig Project
+            </span>
+            <span class="case-nav-title">...</span>
+        </a>
+
+        <a href="projects.html" class="case-nav-overview case-nav-center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+            </svg>
+            Overzicht
+        </a>
+
+        <a href="#" class="case-nav-link next" style="visibility: hidden;">
+            <span class="case-nav-dir">
+                Volgend project
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </span>
+            <span class="case-nav-title">...</span>
+        </a>
+    </div>
+</nav>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-bottom">
+            <p class="copyright">© 2026 Isaac André. Alle rechten voorbehouden.</p>
+            <p class="footer-school">PXL — Digitale Vormgeving</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+
+<div id="image-modal" class="modal">
+    <span class="modal-close">&times;</span>
+    <img class="modal-content" id="modal-img" alt="Vergrote weergave van het project">
+</div>
+
+</body>
+</html>
